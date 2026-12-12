@@ -1,0 +1,98 @@
+# ============================================================
+# Python
+# ============================================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# ============================================================
+# Environment / secrets
+# ============================================================
+
+.env
+.env.*
+!.env.example
+
+# Firebase / service account credentials
+firebase_key.json
+*-firebase-adminsdk-*.json
+serviceAccountKey.json
+google-credentials.json
+
+# ============================================================
+# Backend generated files
+# ============================================================
+
+backend/uploads/*
+backend/reports/*
+backend/logs/*
+
+# Keep directory placeholders
+!backend/uploads/.gitkeep
+!backend/reports/.gitkeep
+!backend/logs/.gitkeep
+
+# ============================================================
+# Machine learning generated files
+# ============================================================
+
+*.log
+
+# ============================================================
+# Frontend
+# ============================================================
+
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# ============================================================
+# IDE
+# ============================================================
+
+.vscode/
+.idea/
+*.code-workspace
+
+# ============================================================
+# OS
+# ============================================================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ============================================================
+# Temporary / cache
+# ============================================================
+
+*.tmp
+*.temp
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# ============================================================
+# Project backup archives
+# ============================================================
+
+*.zip
+# Local credentials and large model files
+backend/firebase_key.json
+backend/trained_model/best_model_hybrid_v2.pth
+backend/backup_before_hybrid_v2/
+frontend/patch_project_info.py
+frontend/patch_report.py
+frontend/src/App.jsx.projectinfo-backup
+frontend/src/components/Sidebar/Sidebar.jsx.projectinfo-backup
+frontend/src/pages/Reports/ReportDetails.jsx.backup
